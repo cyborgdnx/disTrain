@@ -1,0 +1,39 @@
+site_name: DisTrain
+site_description: Distributed training for genomic sequence-to-function models
+
+repo_url: https://github.com/cyborgdnx/disTrain
+repo_name: cyborgdnx/disTrain
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quickstart: quickstart.md
+  - Configuration: configuration.md
+  - Distributed Training: distributed-training.md
+  - Cross Validation: cross-validation.md
+  - Hyperparameter Tuning: hyperparameter-tuning.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
