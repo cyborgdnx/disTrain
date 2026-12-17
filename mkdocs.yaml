@@ -25,10 +25,9 @@ nav:
   - Home: index.md
   - Installation: installation.md
   - Quickstart: quickstart.md
-  - Configuration: configuration.md
-  - Distributed Training: distributed-training.md
-  - Cross Validation: cross-validation.md
-  - Hyperparameter Tuning: hyperparameter-tuning.md
+  - Modules: modules.md
+  - Configuration: config.md
+  - Principle: principle.md
 
 markdown_extensions:
   - admonition
