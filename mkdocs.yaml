@@ -27,6 +27,8 @@ nav:
   - Quickstart: quickstart.md
   - Modules: modules.md
   - Configuration: config.md
+  - Overrides: overrides.md
+  - Containers: containers.md
   - Principle: principle.md
 
 markdown_extensions:
